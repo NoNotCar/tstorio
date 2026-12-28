@@ -225,7 +225,7 @@ export const getSnakeSprite = ({
     r = 2 + toRotation(hd!);
   } else if (!hd) {
     obj = sr.getFrameSprite(3, scale);
-    r = toRotation(td!);
+    r = toRotation(td);
   } else if (hd.aligned(td)) {
     obj = sr.getFrameSprite(1, scale);
     r = toRotation(hd);

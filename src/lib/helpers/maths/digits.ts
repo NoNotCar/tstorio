@@ -25,6 +25,6 @@ export function* getHexDigits(n: number): Iterable<number> {
     magnitude >= 1;
     magnitude /= 16
   ) {
-    yield Math.floor((n % (magnitude * 16)) / magnitude) as Digit;
+    yield Math.floor((n % (magnitude * 16)) / magnitude);
   }
 }

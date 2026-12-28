@@ -19,6 +19,7 @@ export class Aborter {
     const now = performance.now();
     const time = now - ll;
     this.lastLog = now;
+    // eslint-disable-next-line no-console
     console.log(`${accomplishment} in ${time.toFixed(3)}ms`);
   }
 }

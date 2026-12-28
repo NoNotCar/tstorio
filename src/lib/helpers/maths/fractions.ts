@@ -42,7 +42,7 @@ export class Fraction implements ISimpleObject {
   }
 
   create(n: number, d: number): this {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-return, @typescript-eslint/no-unsafe-call
     return new (this.constructor as any)(n, d);
   }
 

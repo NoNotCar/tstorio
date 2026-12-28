@@ -316,7 +316,7 @@ export const sequenceEqual = <T, T2 = T>(
       return false; // One sequence ended before the other
     }
 
-    if (!eq(r1.value, r2.value)) {
+    if (!eq(r1.value as T, r2.value as T2)) {
       return false; // Values not equal
     }
   }

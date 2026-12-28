@@ -220,8 +220,8 @@ export const handleGestures = (
     }
     const to = averagePos("last");
     if (!to) return;
-    const delta = to?.sub(from);
-    const base = { pos: to!, delta, shift: false };
+    const delta = to.sub(from);
+    const base = { pos: to, delta, shift: false };
     if (secondTouch) {
       const endLength = posLength("last");
       handlers.panDelta?.({

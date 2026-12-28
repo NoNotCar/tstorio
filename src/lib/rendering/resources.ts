@@ -55,7 +55,7 @@ export class Image implements Loadable {
 
   async load(): Promise<void> {
     this.texture = await Assets.load(this.src);
-    this.texture!._source.scaleMode = "nearest";
+    this.texture._source.scaleMode = "nearest";
   }
 
   getSprite(scale = 1) {
