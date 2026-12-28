@@ -1,0 +1,27 @@
+{
+  "name": "tstorio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "format": "prettier . --write",
+    "type-check": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/seedrandom": "^3.0.8",
+    "@vitest/ui": "^5.1.2",
+    "prettier": "^3.10.3",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.23",
+    "pixi.js": "^8.24.0",
+    "seedrandom": "^3.0.5",
+    "simplex-noise": "^4.0.3"
+  }
+}
