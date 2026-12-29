@@ -14,10 +14,11 @@ const kbMap = new Map<string, Vector>([
 ]);
 
 export const hasTouch =
-  "maxTouchPoints" in navigator
+  typeof window !== "undefined" &&
+  ("maxTouchPoints" in navigator
     ? navigator.maxTouchPoints > 0
-    : window?.matchMedia("(pointer: coarse)").matches ||
-      "ontouchstart" in window;
+    : window.matchMedia("(pointer: coarse)").matches ||
+      "ontouchstart" in window);
 
 export const getVector = (kbe: KeyboardEvent) => kbMap.get(kbe.code);
 export const getNum = (kbe: KeyboardEvent): number | undefined => {

@@ -440,3 +440,9 @@ export function* zip<T1, T2>(
     yield [r1.value, r2.value];
   }
 }
+
+export function* chain<T>(...iterables: Iterable<T>[]): Iterable<T> {
+  for (const i of iterables) {
+    yield* i;
+  }
+}

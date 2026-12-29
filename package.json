@@ -8,12 +8,14 @@
     "build": "tsc && vite build",
     "format": "prettier . --write",
     "lint": "eslint",
+    "test": "vitest",
     "type-check": "tsc --noEmit",
     "preview": "vite preview"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.1.1",
+    "@types/node": "^26.6.12",
     "@types/seedrandom": "^3.0.8",
     "@vitest/ui": "^5.1.2",
     "eslint": "^10.17.0",

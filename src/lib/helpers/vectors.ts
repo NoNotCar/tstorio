@@ -182,6 +182,14 @@ export class Vector implements IVector {
     return vector(Math.abs(this.x), Math.abs(this.y));
   }
 
+  min(other: IVector) {
+    return vector(Math.min(this.x, other.x), Math.min(this.y, other.y));
+  }
+
+  max(other: IVector) {
+    return vector(Math.max(this.x, other.x), Math.max(this.y, other.y));
+  }
+
   floor() {
     return vector(Math.floor(this.x), Math.floor(this.y));
   }
